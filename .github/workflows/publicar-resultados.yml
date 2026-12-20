@@ -1,0 +1,38 @@
+name: Arquivar resultados Lotto Trivo
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 17 e 47 minutos após os horários previstos, em UTC.
+    - cron: '17,47 1,4,8,10,12,14,16,18,21,23 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: arquivo-lotto-trivo
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v6
+        with:
+          token: ${{ secrets.SEO_PUBLISH_TOKEN }}
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Arquivar resultados reais
+        run: python3 .github/gerar-resultados.py
+      - name: Salvar e publicar
+        run: |
+          git add -- resultados-lotto-trivo/
+          if git diff --cached --quiet; then
+            echo "Nenhum resultado novo."
+            exit 0
+          fi
+          git config user.name "Arquivo de resultados"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atualizar arquivo Lotto Trivo"
+          git push origin HEAD
