@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12100c">
+<meta name="description" content="Resultados Lotto Trivo SuperBancas. Confira os últimos resultados e consulte sorteios anteriores.">
+<title>RESULTADOS LOTTO TRIVO SUPERBANCAS</title>
+<link rel="canonical" href="https://superbancas.app/">
+<meta property="og:url" content="https://superbancas.app/">
+<meta property="og:title" content="RESULTADOS LOTTO TRIVO SUPERBANCAS">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Consulte os resultados Lotto Trivo por data e horário na SuperBancas.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>
+:root{color-scheme:dark;--bg:#0d0c09;--panel:#191511;--accent:#d6ad53;--gold:#e7bd62;--muted:#e0bf6d;--line:#ffffff16}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#342e24,transparent 48%),var(--bg);color:#fcf9f2;font-family:Inter,system-ui,Segoe UI,sans-serif;min-height:100vh}button,input,select{font:inherit}
+.wrap{width:min(1120px,calc(100% - 32px));margin:auto}header{padding:16px 0;border-bottom:1px solid var(--line);background:#0b0a08cc;position:sticky;top:0;z-index:5;backdrop-filter:blur(14px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{display:flex;align-items:center;gap:11px;font-weight:950;letter-spacing:.05em}.brand-mark{width:41px;height:41px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(145deg,#f3d983,#a77924);color:#0d0c09;font-size:22px}.brand small{display:block;color:var(--gold);font-size:10px;letter-spacing:.2em;margin-top:3px}
+.play{border:0;border-radius:999px;padding:12px 22px;background:linear-gradient(110deg,#f4d681,#d5a63e);color:#1b1608;font-weight:950;letter-spacing:.07em;cursor:pointer}.play:hover{filter:brightness(1.08);transform:translateY(-1px)}
+main{padding:38px 0 65px}.hero{text-align:center;padding:24px 0 32px}.eyebrow{color:var(--gold);font-size:11px;font-weight:900;letter-spacing:.24em}.hero h1{font-size:clamp(27px,5vw,46px);line-height:1.08;letter-spacing:-.04em;margin:13px 0}.hero h1 span{color:var(--gold)}.hero p{margin:auto;color:var(--muted);max-width:610px;font-size:14px;line-height:1.6}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:19px}.section-title{font-size:18px;font-weight:900}.status{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:11px;margin-top:5px}.dot,.live-pulse{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}.refresh{border:1px solid #ffffff24;background:#ffffff09;color:#fbf7ee;border-radius:10px;padding:9px 13px;cursor:pointer;font-size:11px;font-weight:800}
+.latest-label{display:flex;align-items:center;gap:9px;color:#efddb2;font-size:11px;font-weight:950;letter-spacing:.16em;margin:0 0 12px}
+#latestResults{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.result-card{background:linear-gradient(145deg,#1f1b15,#14110d);border:1px solid var(--line);border-radius:17px;padding:19px;min-width:0;box-shadow:0 12px 35px #0002}
+.card-head{display:flex;justify-content:space-between;gap:12px;margin-bottom:15px}.card-title{font-weight:900;font-size:16px}.card-date{color:var(--muted);font-size:11px;margin-top:5px}.tag{font-size:10px;font-weight:900;color:#f1e1bb;background:#d6ad531b;border:1px solid #d6ad5338;padding:6px 9px;border-radius:999px;white-space:nowrap}
+.numbers{display:flex;flex-wrap:wrap;gap:9px;margin:10px 0 5px}.number{width:48px;height:48px;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:linear-gradient(145deg,#514023,#2b251d);border:1px solid #90723e;color:#fcf9f2;font-size:15px;font-weight:950;box-shadow:inset 0 1px 2px #ffffff12,0 4px 12px #0003}.number small{font-size:8px;line-height:1;color:#ebd7a3;letter-spacing:.04em}.number.first-number{background:linear-gradient(145deg,#ffe9a0,#c18a27);border-color:#fff0b3;color:#382508;box-shadow:0 5px 17px #d5a23a44}.number.first-number small{color:#634514}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}.field{padding:9px 10px;background:#ffffff06;border:1px solid #ffffff0a;border-radius:9px;min-width:0}.field b{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;margin-bottom:4px}.field span{font-size:13px;font-weight:750;overflow-wrap:anywhere}
+.empty,.error{grid-column:1/-1;text-align:center;padding:32px 18px;background:#ffffff06;border:1px dashed #ffffff24;border-radius:16px;color:var(--muted);line-height:1.6}.error{color:#ffd4c9;border-color:#ff8b7544}.loading{display:flex;justify-content:center;align-items:center;gap:10px;min-height:125px;color:var(--muted);grid-column:1/-1}.spinner{width:18px;height:18px;border:2px solid #ffffff30;border-top-color:var(--gold);border-radius:50%;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.next-draw{margin:17px 0 30px;padding:17px 19px;border-radius:15px;border:1px solid #d8b65a55;background:linear-gradient(105deg,#2c271e,#1f1b15 65%,#302817);display:flex;align-items:center;gap:14px}
+.next-icon{width:43px;height:43px;flex:0 0 43px;display:grid;place-items:center;border-radius:13px;background:#e7bd6220;color:var(--gold);font-size:25px}.next-copy{display:flex;flex-direction:column;gap:5px;min-width:0;flex:1}.next-copy strong{font-size:13px;letter-spacing:.045em;color:#f7e3ae}.next-copy span{font-size:12px;color:#eddaaa}.next-copy span b{color:#fff;font-size:16px;margin-left:4px}.next-copy small{color:#e4c780;margin-left:4px}.countdown{font-variant-numeric:tabular-nums;font-size:18px;font-weight:900;color:var(--gold);white-space:nowrap}
+.history-actions{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.history-actions>div{display:flex;flex-direction:column;gap:4px}.history-actions strong{font-size:16px}.history-actions span{font-size:11px;color:var(--muted)}.history-toggle{border:1px solid #d6ad5366;background:#d6ad5317;color:#f2e4c0;border-radius:10px;padding:11px 14px;font-size:11px;font-weight:950;cursor:pointer;white-space:nowrap}.history-panel{padding-top:16px}.history-panel[hidden]{display:none}
+
+.filter-top{padding:22px;border-radius:19px;border:1px solid #d9b65b55;background:linear-gradient(135deg,#29241c 0%,#1a1611 60%,#25211a 100%);box-shadow:0 18px 45px #0005;margin:4px 0 25px}
+.filter-top-head{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:18px}.filter-kicker{color:#e2c478;font-size:10px;font-weight:950;letter-spacing:.2em}.filter-top-head h2{font-size:clamp(20px,3vw,27px);margin:6px 0}.filter-top-head p{margin:0;color:#e9d196;font-size:12px}.filter-symbol{width:55px;height:55px;display:grid;place-items:center;border-radius:16px;background:#d6ad5320;border:1px solid #d6ad5355;color:#e6cb87;font-size:34px;flex:0 0 auto}
+.filter-top-controls{display:grid;grid-template-columns:1.1fr 1fr auto;gap:11px;align-items:end}.filter-control span{font-size:10px;letter-spacing:.08em;color:#ead49c}.filter-control input,.filter-control select{min-height:48px;background:#0e0d0a;border:1px solid #ffffff28;font-size:14px;font-weight:800}.filter-main-btn{height:48px;border:0;border-radius:10px;padding:0 20px;background:linear-gradient(110deg,#f3d47e,#d5a23a);color:#211804;font-size:11px;font-weight:1000;letter-spacing:.06em;cursor:pointer;white-space:nowrap}.filter-main-btn span{font-size:17px;margin-left:8px}
+.filter-shortcuts{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}.filter-shortcuts button{border:1px solid #ffffff25;background:#ffffff0b;color:#f4e9cc;border-radius:999px;padding:7px 12px;font-size:10px;font-weight:900;cursor:pointer}.filter-shortcuts button:hover{border-color:#d6ad53;color:#e8cf92}
+.results-heading{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:0 0 14px}.results-heading h2{margin:7px 0 0;font-size:clamp(21px,3vw,28px)}.results-count{background:#d6ad5320;border:1px solid #d6ad5345;color:#ebd59f;padding:8px 12px;border-radius:999px;font-size:11px;font-weight:900;white-space:nowrap}
+#historyResults{display:grid;grid-template-columns:1fr;gap:12px}
+.rank-row{display:grid;grid-template-columns:62px minmax(0,1fr) auto;align-items:center;gap:15px;padding:16px 18px;border:1px solid #ffffff16;border-radius:15px;background:linear-gradient(105deg,#1e1a14,#14110d);box-shadow:0 8px 24px #0002}
+.rank-position{height:54px;width:54px;border-radius:13px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(145deg,#3c3429,#28231b);border:1px solid #cb9d2b;color:#f9f3e5;font-weight:1000}.rank-position small{font-size:8px;letter-spacing:.1em;opacity:.8}.rank-position strong{font-size:21px;line-height:1}
+.rank-row.first-place{border-color:#d8b45d99;background:linear-gradient(105deg,#49391a,#201d12 72%,#1f1b15);box-shadow:0 8px 30px #d6ad5117}.first-place .rank-position{background:linear-gradient(145deg,#ffe9a0,#c18a27);border-color:#fff0b3;color:#382508;box-shadow:0 5px 17px #d5a23a44}.rank-main{min-width:0}.rank-time{font-size:clamp(19px,3vw,25px);font-weight:1000;letter-spacing:.015em;color:#fcf9f2}.rank-time-label{font-size:10px;color:#e5ca85;margin-top:3px}.rank-balls{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}.rank-balls .number{width:40px;height:40px;font-size:13px}.first-place .rank-time{color:#ffe4a0}
+
+.result-entry{border:1px solid #ffffff19;border-radius:17px;background:linear-gradient(110deg,#1f1b15,#14110d);padding:17px 18px;display:flex;align-items:center;justify-content:space-between;gap:18px;box-shadow:0 9px 28px #0003}
+.result-entry-head{min-width:115px}.result-entry-time{font-size:clamp(23px,3vw,30px);font-weight:1000;letter-spacing:.02em;color:#fcf9f2;line-height:1.05}.result-entry-date{font-size:10px;color:#e5ca85;margin-top:6px}.result-entry-numbers{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+@media(max-width:680px){.result-entry{align-items:flex-start;flex-direction:column;gap:13px;padding:14px}.result-entry-head{display:flex;align-items:baseline;gap:10px}.result-entry-date{margin:0}.result-entry-numbers{justify-content:flex-start}.number{width:42px;height:44px}}
+
+@media(max-width:680px){.filter-top{padding:16px}.filter-top-controls{grid-template-columns:1fr 1fr}.filter-main-btn{grid-column:1/-1;width:100%}.filter-symbol{width:44px;height:44px;font-size:27px}.rank-row{grid-template-columns:52px minmax(0,1fr);gap:11px;padding:13px}.rank-position{width:48px;height:49px}.rank-balls{grid-column:2;justify-content:flex-start}.rank-balls .number{width:35px;height:35px}.results-heading{align-items:flex-start;flex-direction:column}.next-draw{margin-top:20px}}
+.filters{background:#15130f;border:1px solid var(--line);border-radius:15px;padding:16px;margin:0 0 16px}.filter-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:13px;font-size:13px}.clear-filters{border:1px solid #ffffff20;background:#ffffff08;color:#f6ecd2;border-radius:8px;padding:7px 10px;font-size:11px;font-weight:800;cursor:pointer}.filter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.filter-control{display:flex;flex-direction:column;gap:6px;color:var(--muted);font-size:11px;font-weight:750}.filter-control input,.filter-control select{width:100%;min-width:0;background:#0d0c09;color:#fcf9f2;border:1px solid #ffffff20;border-radius:9px;padding:10px;color-scheme:dark;outline:none}.filter-control input:focus,.filter-control select:focus{border-color:var(--gold)}.filter-foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:11px;color:#d4a735;font-size:10px}
+.cta{margin-top:32px;padding:25px;border:1px solid #d9b65b38;border-radius:18px;background:linear-gradient(110deg,#2c271e,#231f18 65%,#2d2818);display:flex;align-items:center;justify-content:space-between;gap:18px}.cta h2{margin:0 0 6px;font-size:20px}.cta p{margin:0;color:#e9d298;font-size:13px}footer{border-top:1px solid var(--line);padding:22px 0;color:#d4a735;text-align:center;font-size:11px}
+.modal{position:fixed;inset:0;z-index:20;background:#0b0907f2;display:none;flex-direction:column}.modal.open{display:flex}.modalbar{height:58px;flex-shrink:0;display:flex;align-items:center;justify-content:space-between;padding:0 16px;border-bottom:1px solid #ffffff20;background:#100e0b}.modalbrand{font-weight:900;font-size:13px}.close{border:1px solid #ffffff25;background:#ffffff10;color:white;border-radius:9px;padding:8px 13px;cursor:pointer;font-weight:800}.modal iframe{border:0;width:100%;height:calc(100% - 58px);background:white}
+@media(max-width:680px){header{padding:12px 0}.brand{font-size:13px}.brand-mark{width:37px;height:37px}.nav>.play{padding:10px 16px;font-size:11px}main{padding:25px 0 45px}.hero{padding:20px 0 25px}#latestResults{grid-template-columns:1fr}.next-draw{align-items:flex-start;flex-wrap:wrap;padding:14px}.countdown{margin-left:57px;font-size:16px}.history-actions{align-items:flex-start;flex-direction:column}.history-toggle{width:100%}.cta{align-items:flex-start;flex-direction:column}.cta .play{width:100%}.number{width:40px;height:40px}}
+
+.palpite-btn{border:1px solid #d9b65b77;background:linear-gradient(110deg,#f1d27a,#c99a36);color:#211805;border-radius:9px;padding:10px 14px;font-size:10px;font-weight:1000;letter-spacing:.07em;cursor:pointer;box-shadow:0 5px 18px #d7ad3d20}
+.palpite-btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.palpite-actions{width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:11px;margin-top:15px}
+.palpite-panel{width:100%;padding:14px;border:1px solid #d9b65b42;border-radius:13px;background:linear-gradient(135deg,#231f18,#15120e)}
+.palpite-panel[hidden]{display:none}
+.palpite-panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:11px;flex-wrap:wrap}
+.palpite-panel-head strong{font-size:12px;color:#f5df9f;letter-spacing:.06em}
+.palpite-panel-head span{font-size:10px;color:#e5ca85}
+.palpite-list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.palpite-item{min-width:0;display:flex;align-items:center;justify-content:center;gap:5px;padding:10px 5px;border:1px solid #ffffff19;border-radius:10px;background:#0e0d0a;color:#fcf9f2;font-size:16px;font-weight:1000;letter-spacing:.04em;position:relative}
+.palpite-item.hit{border-color:#e7bd6288;background:linear-gradient(145deg,#3a321b,#201c16);box-shadow:0 0 17px #e7bd6224}
+.palpite-digits{display:inline-flex;gap:0}
+.palpite-digits .digit{display:inline-block;border-radius:3px;padding:1px 0}
+.palpite-digits .digit.lit{color:#ffe28a;text-shadow:0 0 7px #ffd65e,0 0 15px #f2bd36;animation:digitGlow 1.4s ease-in-out infinite alternate}
+@keyframes digitGlow{from{text-shadow:0 0 4px #ffd65e}to{text-shadow:0 0 12px #ffd65e,0 0 19px #f2bd36}}
+.bingo-tag{font-size:8px;font-weight:1000;color:#0f0d0a;background:#e8d094;border-radius:5px;padding:3px 4px;letter-spacing:.03em;white-space:nowrap}
+.palpite-tier{font-size:9px;color:#eedcaf;text-align:center;margin-top:8px}
+.result-entry{flex-wrap:wrap}
+.result-entry-numbers .number{position:relative}
+.result-hit-icon{position:absolute;right:-5px;top:-7px;font-size:13px;line-height:1;filter:drop-shadow(0 2px 3px #000);z-index:1}
+.result-hit-icon.small-star{font-size:10px;right:-3px;top:-5px}
+.palpite-empty{font-size:11px;color:#e5ca85;padding:8px 2px}
+@media(max-width:680px){.palpite-list{grid-template-columns:repeat(2,minmax(0,1fr))}.palpite-item{justify-content:center}.palpite-actions{align-items:stretch}.palpite-btn{width:100%}}
+
+
+:root{--bg:#10100e;--panel:#1a1916;--gold:#e7bc64;--muted:#b4ad9e;--line:#e6c87826}
+body{background:radial-gradient(ellipse at 50% -15%,#493717 0,transparent 48%),#10100e;color:#f8f5ec}
+header{background:#10100eeb;border-bottom-color:#bd96443b}
+.brand-mark{background:linear-gradient(145deg,#fce4a1,#b88029);color:#17120a;font-size:25px;font-weight:1000;box-shadow:0 0 18px #d6ad532d}
+.hero h1{color:#faf7ed}.hero h1 span{color:#f3d17c}
+.filter-top{background:linear-gradient(125deg,#302819,#1a1916 62%,#242019);border-color:#cba24f69}
+.filter-control input,.filter-control select{background:#141310;border-color:#cba24f47}
+.result-entry{background:linear-gradient(110deg,#24211b,#171614);border-color:#d6ad5327}
+.result-entry-time{color:#f5d98c}
+.number{background:linear-gradient(155deg,#33312d,#252420);border-color:#706554;color:#f9f5e9}
+.number small{color:#d0c5ac}
+.number.first-number{background:linear-gradient(145deg,#ffe9a0,#c18a27);border-color:#fff0b3;color:#382508}
+.number.first-number small{color:#634514}
+.next-draw{background:linear-gradient(100deg,#31271a,#201d17);border-color:#d7b36766;flex-wrap:wrap}
+.palpite-panel{background:linear-gradient(135deg,#27231b,#171614)}
+.palpite-item{background:#141310}
+.palpite-btn,.play,.filter-main-btn{background:linear-gradient(115deg,#ffe6a0,#c89535);color:#211807}
+.palpite-btn:focus-visible,.play:focus-visible,.filter-main-btn:focus-visible,.refresh:focus-visible{outline:2px solid #fff0ba;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.palpite-digits .digit.lit{animation:none}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand"><div class="brand-mark" aria-hidden="true">S</div><div>SUPERBANCAS<small>LOTTOTRIVO</small></div></div><button class="play" type="button" onclick="openGame()">JOGAR AGORA ↗</button></div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">PORTAL DE RESULTADOS</div><h1>RESULTADOS <span>LOTTO TRIVO</span><br>SUPERBANCAS</h1><p>Acompanhe os últimos resultados e consulte os sorteios anteriores por data e horário.</p></section>
+<section aria-label="Resultados">
+<div class="toolbar"><div><div class="section-title">Resultados Lotto Trivo</div><div class="status"><span class="dot"></span><span id="updated">Conectando à API...</span></div></div><button class="refresh" id="refresh" type="button" onclick="loadResults(true)">↻ ATUALIZAR</button></div>
+<div class="filter-top">
+  <div class="filter-top-head"><div><span class="filter-kicker">CONSULTA DE RESULTADOS</span><h2>Escolha o dia dos sorteios</h2><p>Veja todos os resultados da data selecionada, do mais recente ao mais antigo.</p></div><div class="filter-symbol">⌕</div></div>
+  <div class="filter-top-controls">
+    <label class="filter-control"><span>DATA DOS RESULTADOS</span><input type="date" id="historyDate" onchange="applyFilters()"></label>
+    <label class="filter-control"><span>HORÁRIO (OPCIONAL)</span><select id="historyTime" onchange="applyFilters()"><option value="">Todos os horários</option></select></label>
+    <button class="filter-main-btn" type="button" onclick="applyFilters()">FILTRAR RESULTADOS <span>→</span></button>
+  </div>
+  <div class="filter-shortcuts"><button type="button" onclick="selectDateOffset(0)">HOJE</button><button type="button" onclick="selectDateOffset(1)">ONTEM</button><button type="button" onclick="selectDateOffset(2)">2 DIAS ATRÁS</button><button type="button" onclick="clearFilters()">LIMPAR</button></div>
+</div>
+<div class="results-heading"><div><span class="latest-label"><span class="live-pulse"></span> RESULTADOS DO DIA</span><h2 id="selectedDateTitle">Resultados de hoje</h2></div><span class="results-count" id="filterCount">Carregando...</span></div>
+<div id="historyResults"><div class="loading"><span class="spinner"></span> Carregando resultados...</div></div>
+<div class="next-draw" id="nextDraw"><div class="next-icon">◷</div><div class="next-copy"><strong>AGUARDANDO PRÓXIMO RESULTADO ...</strong><span>Próximo sorteio previsto para <b id="nextDrawTime">--:--</b> <small id="nextDrawDate"></small></span></div><div class="countdown" id="countdown">--:--:--</div><button class="palpite-btn" id="nextPalpiteBtn" type="button" onclick="toggleNextPalpite()">CONFERIR PALPITES</button></div><div class="palpite-panel" id="nextPalpitePanel" hidden></div>
+</section>
+<section class="cta"><div><h2>Pronto para jogar?</h2><p>Acesse a plataforma SuperBancas pelo botão abaixo.</p></div><button class="play" type="button" onclick="openGame()">JOGAR NA SUPERBANCAS ↗</button></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> SUPERBANCAS · RESULTADOS LOTTO TRIVO</div></footer>
+<div class="modal" id="gameModal" role="dialog" aria-modal="true" aria-label="Plataforma SuperBancas"><div class="modalbar"><div class="modalbrand">SUPERBANCAS · PLATAFORMA</div><button class="close" onclick="closeGame()" type="button">✕ FECHAR</button></div><iframe id="gameFrame" title="Plataforma SuperBancas" loading="lazy" allow="clipboard-read; clipboard-write; fullscreen; autoplay" allowfullscreen></iframe></div>
+<script>
+const API_URL="https://script.google.com/macros/s/AKfycbyQpGrbaq8q8xUB6n2qT6tabyg7cJ6zdw3l1V5yb1ftKWy2Hl8s1YdCsYZ0ARu_kk4KHg/exec?action=resultados";
+const GAME_URL="https://app.superbancas.club/pr/1hROl7pY";
+// Depois de publicar o Apps Script de palpites, cole aqui a URL terminada em /exec.
+const PALPITES_API_URL="https://script.google.com/macros/s/AKfycbxu0mvqxfPcQFEyE1CaWj7vc_-mwMDpkXtcie7gyjz9gdWBF7rgwYQrcnHpL1apHlTU/exec";
+const DRAW_HOURS=["01:00","05:00","07:00","09:00","11:00","13:00","15:00","18:00","20:00","22:00"];
+const latestEl=document.getElementById("latestResults"),historyEl=document.getElementById("historyResults"),updatedEl=document.getElementById("updated"),refreshBtn=document.getElementById("refresh");
+let allRows=[];
+let nextDrawKey="";
+const palpiteCache={};
+let lastEnsuredKey="";
+document.getElementById("year").textContent=new Date().getFullYear();
+try{localStorage.removeItem("lottoTrivoPalpites_v1")}catch(e){}
+function openGame(){const modal=document.getElementById("gameModal"),frame=document.getElementById("gameFrame");if(!frame.src)frame.src=GAME_URL;modal.classList.add("open");document.body.style.overflow="hidden"}
+function closeGame(){document.getElementById("gameModal").classList.remove("open");document.body.style.overflow=""}
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeGame()});
+function findRows(data){if(Array.isArray(data))return data;if(!data||typeof data!=="object")return[];for(const k of ["resultados","results","data","dados","concursos","draws","items"]){if(Array.isArray(data[k]))return data[k];if(data[k]&&typeof data[k]==="object"){const a=findRows(data[k]);if(a.length)return a}}const a=Object.values(data).filter(Array.isArray).sort((x,y)=>y.length-x.length);return a[0]||[]}
+function labelize(k){return String(k).replace(/([a-z])([A-Z])/g,"$1 $2").replace(/[_-]/g," ").replace(/\b\w/g,c=>c.toUpperCase())}
+function isNumberList(v){return Array.isArray(v)&&v.length>0&&v.every(x=>typeof x==="number"||/^\d[\d\s]*$/.test(String(x).trim()))}
+function formatValue(v){if(v===null||v===undefined||v==="")return"—";if(Array.isArray(v))return v.join(" · ");if(typeof v==="object")return Object.entries(v).map(([k,x])=>labelize(k)+": "+formatValue(x)).join(" | ");return String(v)}
+function escapeHtml(v){return String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function firstValue(row,pattern){if(!row||typeof row!=="object")return"";const x=Object.entries(row).find(([k,v])=>pattern.test(k)&&v!==null&&v!==undefined&&typeof v!=="object");return x?String(x[1]):""}
+function localDateFromDate(d){return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`}
+function localTimeFromDate(d){return `${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")}`}
+function parseDate(v){
+  if(!v)return null;
+  const s=String(v).trim();
+  // ISO timestamps are converted to the visitor's local timezone (Brazil), avoiding UTC date shifts.
+  if(/^\d{4}-\d\d-\d\dT/.test(s)){const d=new Date(s);if(!Number.isNaN(d.getTime()))return localDateFromDate(d)}
+  let m=s.match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})/);
+  if(m)return `${m[1]}-${m[2].padStart(2,"0")}-${m[3].padStart(2,"0")}`;
+  m=s.match(/^(\d{1,2})[/. -](\d{1,2})[/. -](\d{4})/);
+  if(m)return `${m[3]}-${m[2].padStart(2,"0")}-${m[1].padStart(2,"0")}`;
+  const d=new Date(s);return Number.isNaN(d.getTime())?null:localDateFromDate(d);
+}
+function parseTime(v){
+  if(!v)return null;
+  const s=String(v).trim();
+  // If the API sends an ISO UTC timestamp, convert it to local time before reading the draw hour.
+  if(/^\d{4}-\d\d-\d\dT/.test(s)){const d=new Date(s);if(!Number.isNaN(d.getTime()))return localTimeFromDate(d)}
+  const m=s.match(/(?:^|\D)(\d{1,2})[:h](\d{2})(?::\d{2})?/i);
+  if(!m)return null;
+  const h=+m[1],n=+m[2];
+  return h<24&&n<60?`${String(h).padStart(2,"0")}:${String(n).padStart(2,"0")}`:null;
+}
+function rowDate(row){
+  if(!row||typeof row!=="object")return null;
+  // `datetime` is the authoritative draw timestamp supplied by this API (local -03:00).
+  const stamp=String(row.datetime||"").trim();
+  const dm=stamp.match(/^(\d{4}-\d\d-\d\d)T/);
+  if(dm)return dm[1];
+  const id=String(row.id||"").match(/^(\d{4})(\d{2})(\d{2})\d{6}$/);
+  if(id)return `${id[1]}-${id[2]}-${id[3]}`;
+  return parseDate(firstValue(row,/^data$|date|dia/i));
+}
+function rawRowTime(row){
+  if(!row||typeof row!=="object")return null;
+  // Do NOT use API `hora`: it is a spreadsheet time serial (1899 date) and is offset/misleading.
+  const stamp=String(row.datetime||"").trim();
+  let m=stamp.match(/T(\d{2}:\d{2})(?::\d{2})?(?:Z|[+-]\d{2}:?\d{2})?$/);
+  if(m)return m[1];
+  // The id is YYYYMMDDHHmmss and reliably carries the scheduled local draw time.
+  m=String(row.id||"").match(/^\d{8}(\d{2})(\d{2})\d{2}$/);
+  if(m)return `${m[1]}:${m[2]}`;
+  // Legacy fallback only when datetime/id are absent.
+  const fallback=Object.entries(row).find(([k,v])=>/^(horario|hora|time)$/i.test(k)&&v!==null&&v!==undefined&&typeof v!=="object");
+  return parseTime(fallback?fallback[1]:null);
+}
+function rowTime(row){
+  const raw=rawRowTime(row);
+  if(!raw)return null;
+  const mins=Number(raw.slice(0,2))*60+Number(raw.slice(3,5));
+  const slots=DRAW_HOURS.map(x=>Number(x.slice(0,2))*60).filter(x=>x<=mins);
+  if(!slots.length)return null;
+  const slot=slots[slots.length-1];
+  return `${String(Math.floor(slot/60)).padStart(2,"0")}:00`;
+}
+function renderCard(row,i){if(!row||typeof row!=="object")row={Resultado:row};const entries=Object.entries(row).filter(([,v])=>v!==null&&v!==undefined&&v!=="");const ne=entries.find(([k,v])=>/numero|dezena|milhar|bola|palpite|resultado|sorteio/i.test(k)&&isNumberList(v))||entries.find(([,v])=>isNumberList(v));const te=entries.find(([k,v])=>/nome|titulo|loteria|modalidade|concurso|tipo/i.test(k)&&typeof v!=="object");const title=te?formatValue(te[1]):"Resultado "+(i+1);const date=rowDate(row),time=rowTime(row);const ignored=new Set([ne&&ne[0],te&&te[0]]);const fields=entries.filter(([k,v])=>!ignored.has(k)&&!Array.isArray(v)&&typeof v!=="object").slice(0,8);const nums=ne?ne[1]:[];return`<article class="result-card"><div class="card-head"><div><div class="card-title">${escapeHtml(title)}</div><div class="card-date">${date?escapeHtml(date.split("-").reverse().join("/")):""}${time?" · "+escapeHtml(time.replace(":","h")):""}</div></div><span class="tag">LOTTO TRIVO</span></div>${nums.length?`<div class="numbers">${nums.map(n=>`<span class="number">${escapeHtml(n)}</span>`).join("")}</div>`:""}${fields.length?`<div class="fields">${fields.map(([k,v])=>`<div class="field"><b>${escapeHtml(labelize(k))}</b><span>${escapeHtml(formatValue(v))}</span></div>`).join("")}</div>`:""}</article>`}
+function sortNewest(rows){return[...rows].sort((a,b)=>{const da=rowDate(a)||"0000-00-00",db=rowDate(b)||"0000-00-00";if(da!==db)return db.localeCompare(da);return(rowTime(b)||"00:00").localeCompare(rowTime(a)||"00:00")})}
+function selectDateOffset(offset){
+  const d=new Date();d.setDate(d.getDate()-offset);
+  document.getElementById("historyDate").value=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+  document.getElementById("historyTime").value="";
+  applyFilters();
+}
+function clearFilters(){
+  document.getElementById("historyDate").value="";
+  document.getElementById("historyTime").value="";
+  applyFilters();
+}
+function latestCompletedDrawTime(now=new Date()){
+  const current=now.getHours()*60+now.getMinutes();
+  const slots=DRAW_HOURS.map(x=>Number(x.slice(0,2))*60).filter(x=>x<=current);
+  if(!slots.length)return null;
+  const slot=slots[slots.length-1];
+  return `${String(Math.floor(slot/60)).padStart(2,"0")}:00`;
+}
+function applyFilters(){
+  const date=document.getElementById("historyDate").value;
+  const time=document.getElementById("historyTime").value;
+  const today=localDateFromDate(new Date());
+  const latestToday=latestCompletedDrawTime();
+  let rows=allRows.filter(r=>{
+    const d=rowDate(r),t=rowTime(r);
+    if(date&&d!==date)return false;
+    if(time&&t!==time)return false;
+    // Never show a future draw as completed for today's results.
+    if(d===today&&(!t||!latestToday||t>latestToday))return false;
+    return true;
+  });
+  rows=rows.sort((a,b)=>{
+    const da=rowDate(a)||"",db=rowDate(b)||"";
+    if(da!==db)return db.localeCompare(da);
+    return (rowTime(b)||"00:00").localeCompare(rowTime(a)||"00:00");
+  });
+  const dateTitle=date?new Date(date+"T12:00:00").toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"long",year:"numeric"}):"Todas as datas";
+  document.getElementById("selectedDateTitle").textContent=date?`Resultados de ${dateTitle}`:"Todos os resultados";
+  document.getElementById("filterCount").textContent=`${rows.length} RESULTADO${rows.length===1?"":"S"}`;
+  if(!rows.length){
+    historyEl.innerHTML='<div class="empty">Nenhum resultado disponível para essa data e horário. Os sorteios futuros não são exibidos como concluídos.</div>';
+    return;
+  }
+  historyEl.innerHTML=rows.map(renderResultEntry).join("");
+}
+function drawKey(date,time){return `${date}_${(time||"").replace(":","")}`;}
+function jsonpRequest(url){
+  return new Promise((resolve,reject)=>{
+    if(!PALPITES_API_URL||PALPITES_API_URL.includes("COLE_AQUI")){reject(new Error("O servidor central de palpites ainda não foi configurado."));return;}
+    const callback="__lottoPalpiteCb"+Date.now()+Math.floor(Math.random()*100000);
+    const script=document.createElement("script");let finished=false;
+    const cleanup=()=>{if(finished)return;finished=true;delete window[callback];script.remove();clearTimeout(timer)};
+    const timer=setTimeout(()=>{cleanup();reject(new Error("Tempo esgotado ao consultar o servidor de palpites."))},15000);
+    window[callback]=(data)=>{cleanup();resolve(data)};
+    script.onerror=()=>{cleanup();reject(new Error("Não foi possível conectar ao servidor central de palpites."))};
+    script.src=url+(url.includes("?")?"&":"?")+"callback="+encodeURIComponent(callback)+"&_="+Date.now();
+    document.head.appendChild(script);
+  });
+}
+async function getPalpites(key,ensure=false){
+  if(!key)return null;
+  if(palpiteCache[key]?.length===10)return {found:true,numbers:palpiteCache[key]};
+  const url=PALPITES_API_URL+"?action=palpites&key="+encodeURIComponent(key)+(ensure?"&ensure=1":"");
+  const data=await jsonpRequest(url);
+  if(!data||data.ok!==true)throw new Error(data?.error||"Resposta inválida do servidor de palpites.");
+  const numbers=Array.isArray(data.numbers)?data.numbers.map(x=>String(x).padStart(4,"0")):[];
+  if(data.found&&numbers.length===10)palpiteCache[key]=numbers;
+  return {found:data.found===true,numbers};
+}
+function matchTier(guess,result){
+  const g=String(guess).replace(/\D/g,"").padStart(4,"0").slice(-4);
+  const r=String(result).replace(/\D/g,"").padStart(4,"0").slice(-4);
+  if(g===r)return 4;
+  if(g.slice(-3)===r.slice(-3))return 3;
+  if(g.slice(-2)===r.slice(-2))return 2;
+  return 0;
+}
+function tierLabel(t){return t===4?"MILHAR":t===3?"CENTENA":t===2?"DEZENA":""}
+function tierIcon(t){return t===4?"🚀":t===3?"⭐":"🔥"}
+function analyzePalpites(guesses,results){
+  const guessHits=guesses.map(g=>{
+    let best={tier:0,result:null};
+    results.forEach((r,i)=>{const tier=matchTier(g,r);if(tier>best.tier)best={tier,result:r,index:i}});
+    return best;
+  });
+  const resultHits=results.map(r=>{
+    let best=0;
+    guesses.forEach(g=>{best=Math.max(best,matchTier(g,r))});
+    return best;
+  });
+  return{guessHits,resultHits};
+}
+function renderPalpitePanel(guesses,results,title){
+  if(!Array.isArray(guesses)||guesses.length!==10)return '<div class="palpite-empty">Não houve palpites publicados para este sorteio. O sistema não cria palpites retroativos.</div>';
+  const analysis=analyzePalpites(guesses,results);
+  const hits=analysis.guessHits.filter(x=>x.tier>0).length;
+  const items=guesses.map((g,i)=>{
+    const hit=analysis.guessHits[i],tier=hit.tier;
+    const digits=g.split("").map((d,pos)=>`<span class="digit ${tier&&pos>=4-tier?"lit":""}">${d}</span>`).join("");
+    return `<div class="palpite-item ${tier?"hit":""}"><span class="palpite-digits">${digits}</span>${tier?`<span class="bingo-tag">BINGO ${tierIcon(tier)}</span>`:""}</div>`;
+  }).join("");
+  const resultsText=results.length?`${results.length} números conferidos`:"Aguardando resultado";
+  return `<div class="palpite-panel-head"><strong>🎯 PALPITES ${escapeHtml(title||"DO SORTEIO")}</strong><span>${hits?`${hits} de 10 com acerto`:"10 milhares publicados"} · ${resultsText}</span></div><div class="palpite-list">${items}</div><div class="palpite-tier">🔥 Dezena · ⭐ Centena · 🚀 Milhar · Os dígitos acertados ficam destacados. Palpites aleatórios, sem garantia de premiação.</div>`;
+}
+function renderResultBalls(nums,guesses){
+  const analysis=analyzePalpites(guesses,nums);
+  return nums.length?nums.map((n,i)=>{
+    const tier=analysis.resultHits[i]||0;
+    const icon=tier?`<span class="result-hit-icon ${tier===3?"small-star":""}" title="${tierLabel(tier)}">${tierIcon(tier)}</span>`:"";
+    return `<span class="number ${i===0?"first-number":""}">${icon}<small>${i+1}º</small>${escapeHtml(n)}</span>`;
+  }).join(""):'<span class="result-entry-date">Números não identificados no retorno da API</span>';
+}
+async function toggleDrawPalpite(key){
+  const panel=document.getElementById("palpite-"+key);if(!panel)return;
+  const opening=panel.hidden;
+  if(opening){
+    panel.hidden=false;panel.innerHTML='<div class="palpite-empty">Consultando palpites publicados...</div>';
+    const [date,hm]=key.split("_"),time=hm?`${hm.slice(0,2)}:${hm.slice(2)}`:"";
+    const row=allRows.find(r=>rowDate(r)===date&&rowTime(r)===time),results=row?extractNumbers(row):[];
+    try{
+      const data=await getPalpites(key,false);
+      panel.innerHTML=renderPalpitePanel(data.numbers,results,`${time.replace(":","h")} · ${date.split("-").reverse().join("/")}`);
+      if(data.found&&row){const article=document.getElementById("entry-"+key),balls=article?.querySelector(".result-entry-numbers");if(balls)balls.innerHTML=renderResultBalls(results,data.numbers)}
+    }catch(err){panel.innerHTML=`<div class="palpite-empty">${escapeHtml(err.message)}</div>`}
+  }else panel.hidden=true;
+}
+async function toggleNextPalpite(){
+  const panel=document.getElementById("nextPalpitePanel");if(!panel||!nextDrawKey)return;
+  const opening=panel.hidden;
+  if(opening){
+    panel.hidden=false;panel.innerHTML='<div class="palpite-empty">Carregando os palpites oficiais deste horário...</div>';
+    const [date,hm]=nextDrawKey.split("_"),time=`${hm.slice(0,2)}:${hm.slice(2)}`;
+    try{const data=await getPalpites(nextDrawKey,true);panel.innerHTML=renderPalpitePanel(data.numbers,[],`${time.replace(":","h")} · ${date.split("-").reverse().join("/")}`)}
+    catch(err){panel.innerHTML=`<div class="palpite-empty">${escapeHtml(err.message)}</div>`}
+  }else panel.hidden=true;
+}
+function renderResultEntry(row){
+  const time=rowTime(row),date=rowDate(row),nums=extractNumbers(row);
+  const label=time?time.replace(":","h"):"Horário não informado";
+  const key=drawKey(date||"sem-data",time||"sem-horario");
+  return `<article class="result-entry" id="entry-${key}">
+    <div class="result-entry-head"><div class="result-entry-time">${escapeHtml(label)}</div><div class="result-entry-date">${date?escapeHtml(date.split("-").reverse().join("/")):"Resultado Lotto Trivo"}</div></div>
+    <div class="result-entry-numbers">${renderResultBalls(nums,[])}</div>
+    <div class="palpite-actions"><button class="palpite-btn" type="button" onclick="toggleDrawPalpite('${key}')">CONFERIR PALPITES</button><div class="palpite-panel" id="palpite-${key}" hidden></div></div>
+  </article>`;
+}
+function extractNumbers(row){
+  if(!row||typeof row!=="object")return[];
+  const entries=Object.entries(row);
+  const preferred=entries.find(([k,v])=>/(numeros|dezenas|bolas|resultado|milhar|palpite)/i.test(k)&&Array.isArray(v)&&v.length&&v.every(x=>typeof x==="number"||/^\d+$/.test(String(x).replace(/\s+/g,""))));
+  const fallback=entries.find(([k,v])=>Array.isArray(v)&&v.length&&v.every(x=>typeof x==="number"||/^\d+$/.test(String(x).replace(/\s+/g,""))));
+  const val=preferred||fallback;
+  if(val)return val[1].map(x=>String(x).replace(/\s+/g,"").padStart(4,"0"));
+  const scalar=entries.filter(([k,v])=>/(numero|dezena|bola|milhar)/i.test(k)&&v!==null&&v!==undefined&&typeof v!=="object").map(([,v])=>String(v).replace(/\s+/g,"").padStart(4,"0"));
+  return scalar;
+}
+function updateNextDraw(){
+  const now=new Date();let next=null;
+  for(let day=0;day<2&&!next;day++){
+    const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+day);
+    for(const hm of DRAW_HOURS){
+      const [h,m]=hm.split(":").map(Number),candidate=new Date(d.getFullYear(),d.getMonth(),d.getDate(),h,m);
+      if(candidate>now){next=candidate;break}
+    }
+  }
+  if(!next)return;
+  const date=localDateFromDate(next),time=localTimeFromDate(next),key=drawKey(date,time);
+  if(key!==nextDrawKey){
+    nextDrawKey=key;lastEnsuredKey=key;
+    const panel=document.getElementById("nextPalpitePanel");panel.hidden=true;panel.innerHTML="";
+    // O servidor cria uma única vez o palpite do próximo sorteio e devolve o mesmo conjunto a todos.
+    getPalpites(key,true).catch(err=>{console.warn("Palpites centrais:",err.message)});
+  }
+  document.getElementById("nextDrawTime").textContent=next.toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"});
+  document.getElementById("nextDrawDate").textContent=next.toLocaleDateString("pt-BR");
+  const ms=next-now,hh=Math.floor(ms/3600000),mm=Math.floor(ms%3600000/60000),ss=Math.floor(ms%60000/1000);
+  document.getElementById("countdown").textContent=[hh,mm,ss].map(x=>String(x).padStart(2,"0")).join(":");
+}
+async function loadResults(manual=false){refreshBtn.disabled=true;refreshBtn.textContent="CARREGANDO...";if(manual)historyEl.innerHTML='<div class="loading"><span class="spinner"></span> Atualizando resultados...</div>';try{const res=await fetch(API_URL,{cache:"no-store",headers:{"Accept":"application/json"}});if(!res.ok)throw Error("A API respondeu com status "+res.status);const payload=await res.json(),rows=findRows(payload);allRows=sortNewest(rows);if(!allRows.length){historyEl.innerHTML='<div class="empty">Ainda não há resultados disponíveis na API.</div>';document.getElementById("filterCount").textContent="0 RESULTADOS"}else{const dateInput=document.getElementById("historyDate");if(!dateInput.value)selectDateOffset(0);else applyFilters()}updatedEl.textContent="Atualizado em "+new Date().toLocaleTimeString("pt-BR")}catch(err){historyEl.innerHTML='<div class="error"><strong>Não foi possível carregar os resultados.</strong><br>'+escapeHtml(err.message)+'<br>Se houver bloqueio CORS, será necessário ajustar a permissão de acesso da API.</div>';updatedEl.textContent="Falha ao consultar a API";document.getElementById("filterCount").textContent="ERRO AO CARREGAR"}finally{refreshBtn.disabled=false;refreshBtn.textContent="↻ ATUALIZAR"}}
+const timeSelect=document.getElementById("historyTime");timeSelect.innerHTML='<option value="">Todos os horários</option>'+DRAW_HOURS.map(t=>`<option value="${t}">${t.replace(":","h")}</option>`).join("");
+updateNextDraw();setInterval(updateNextDraw,1000);selectDateOffset(0);loadResults();setInterval(()=>loadResults(false),60000);
+</script>
+</body></html>
